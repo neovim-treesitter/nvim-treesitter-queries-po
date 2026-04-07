@@ -1,8 +1,7 @@
 {
+  "parser_version": "bd860a0f57f697162bf28e576674be9c1500db5e",
+  "location": null,
   "lang": "po",
   "url": "https://github.com/tree-sitter-grammars/tree-sitter-po",
-  "semver": false,
-  "min_version": null,
-  "max_version": null,
-  "location": null
+  "semver": false
 }
